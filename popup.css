@@ -1,0 +1,31 @@
+body{
+    background: #000;
+    color: #fff;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+.wrapper {
+    width: 300px;
+    text-align: center;
+}
+
+.changeColorBtn {
+    width: 200px;
+    outline: none;
+    border: none;
+    border-radius: 2px;
+    padding: 5px;
+    background: #facc15;
+    color: #fff;
+    cursor: pointer;
+}
+
+.changeColorBtn:hover {
+    background: #eab308;
+}
+
+.colorGrid {
+    width: 20px;
+    height: 20px;
+    border-radius: 2px;
+}
