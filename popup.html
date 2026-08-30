@@ -1,16 +1,68 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
+    <meta charset="UTF-8">
     <link rel="stylesheet" href="popup.css">
 </head>
 <body>
-    <div class="wrapper">
-        <h2>Color Picker</h2>
-    <button class="changeColorBtn">Pick Color</button>
-    <div class="selectedColor">
-        <span class="colorGrid"></span>
-        <span class="colorValue"></span>
-    </div>
+    <div class="app">
+        <header class="app-header">
+            <div class="logo">
+                <svg width="24" height="24" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                    <path d="M12 3a9 9 0 1 0 9 9c0-.46-.04-.92-.1-1.36a5.39 5.39 0 0 1-4.4 2.26 5.4 5.4 0 0 1-3.14-9.8c-.44-.06-.9-.1-1.36-.1z" fill="#facc15"/>
+                </svg>
+                <h1>Color Picker</h1>
+            </div>
+        </header>
+
+        <div class="color-display-card">
+            <div class="colorPreview" id="colorPreview"></div>
+            <div class="color-info">
+                <input type="color" id="colorInput" value="#facc15" aria-label="Color">
+                <div class="color-value-actions">
+                    <span class="hexValue" id="hexValue">#facc15</span>
+                    <button class="copyBtn" id="copyBtn" title="Copy HEX">
+                        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                            <rect x="9" y="9" width="13" height="13" rx="2" ry="2"></rect>
+                            <path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"></path>
+                        </svg>
+                        <span class="copyText">Copy</span>
+                    </button>
+                </div>
+            </div>
+        </div>
+
+        <div class="format-tabs">
+            <button class="tab active" data-format="hex">HEX</button>
+            <button class="tab" data-format="rgb">RGB</button>
+            <button class="tab" data-format="hsl">HSL</button>
+            <button class="copy-btn-sm" id="copyBtnSm">
+                <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                    <rect x="9" y="9" width="13" height="13" rx="2" ry="2"></rect>
+                    <path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"></path>
+                </svg>
+            </button>
+        </div>
+
+        <div class="formatted-value" id="formattedValue">#facc15</div>
+
+        <button class="pickBtn" id="pickBtn">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <path d="m22 2-7 20-4-9-9-4Z"></path>
+                <path d="M22 2 11 13"></path>
+            </svg>
+            Pick Color from Screen
+        </button>
+
+        <div class="history-section" id="historySection">
+            <div class="history-header">
+                <span>Recent Colors</span>
+                <button class="clearBtn" id="clearBtn">Clear</button>
+            </div>
+            <div class="history-list" id="historyList"></div>
+        </div>
+
+        <div class="toast" id="toast">Copied!</div>
     </div>
     <script src="popup.js"></script>
 </body>

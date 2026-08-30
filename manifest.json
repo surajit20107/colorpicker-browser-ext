@@ -1,7 +1,7 @@
 {
     "name": "Color Picker",
-    "description": "Pick colors from any web pages with ease.",
-    "version": "1.0",
+    "description": "Pick colors from any web page and copy them in HEX, RGB or HSL with ease.",
+    "version": "2.0",
     "manifest_version": 3,
     "permissions": [
         "activeTab",
@@ -13,6 +13,7 @@
     "icons": {
         "16": "/images/picker_16.png",
         "32": "/images/picker_32.png",
-        "48": "/images/picker_48.png"
+        "48": "/images/picker_48.png",
+        "128": "/images/picker_128.png"
     }
 }
