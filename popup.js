@@ -141,7 +141,6 @@ function renderHistory() {
         item.addEventListener('click', () => {
             setColor(hex);
             addToHistory(hex);
-            showToast(`${hex} selected`);
         });
         historyList.appendChild(item);
     });
